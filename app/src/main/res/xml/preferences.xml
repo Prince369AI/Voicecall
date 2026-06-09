@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="Gamer Mode">
+        <SwitchPreferenceCompat
+            android:key="gamer_mode_enabled"
+            android:title="Gamer Mode"
+            android:summary="Show floating popup instead of full screen during games" />
+
+        <SwitchPreferenceCompat
+            android:key="gamer_dnd"
+            android:title="Do Not Disturb while gaming"
+            android:summary="Silence all calls except favourites when a game is detected"
+            android:dependency="gamer_mode_enabled" />
+
+        <ListPreference
+            android:key="overlay_position_default"
+            android:title="Default popup position"
+            android:entries="@array/overlay_position_entries"
+            android:entryValues="@array/overlay_position_values"
+            android:defaultValue="top_left" />
+
+        <SeekBarPreference
+            android:key="overlay_opacity"
+            android:title="Popup opacity"
+            android:max="100"
+            android:defaultValue="92" />
+
+        <SeekBarPreference
+            android:key="overlay_size_scale"
+            android:title="Popup size"
+            android:max="130"
+            android:defaultValue="100" />
+
+        <Preference
+            android:key="manage_game_list"
+            android:title="Manage game list"
+            android:summary="Add custom apps to detect as games" />
+
+        <Preference
+            android:key="grant_overlay_permission"
+            android:title="Draw over other apps"
+            android:summary="Required for floating popup — tap to grant" />
+
+        <Preference
+            android:key="grant_usage_permission"
+            android:title="Usage access"
+            android:summary="Required to detect running games — tap to grant" />
+    </PreferenceCategory>
+</PreferenceScreen>

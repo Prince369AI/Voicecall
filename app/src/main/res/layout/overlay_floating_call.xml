@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="280dp"
+    android:layout_height="72dp"
+    android:background="@drawable/rounded_bg"
+    android:padding="4dp">
+
+    <View
+        android:id="@+id/drag_handle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/avatar_circle"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/ic_launcher_background" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp">
+
+            <TextView
+                android:id="@+id/tv_caller_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Unknown"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:singleLine="true"/>
+
+            <TextView
+                android:id="@+id/tv_caller_number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="000-000-0000"
+                android:textColor="#80CBC4"
+                android:textSize="12sp"
+                android:singleLine="true"/>
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btn_answer"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#00E676"
+            android:src="@android:drawable/ic_menu_call"
+            android:tint="@android:color/white"
+            android:background="@drawable/ic_launcher_background"/>
+
+        <ImageButton
+            android:id="@+id/btn_decline"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="4dp"
+            android:backgroundTint="#FF1744"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            android:tint="@android:color/white"
+            android:background="@drawable/ic_launcher_background"/>
+
+        <ImageButton
+            android:id="@+id/btn_expand"
+            android:layout_width="20dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:background="@android:color/transparent"
+            android:src="@android:drawable/ic_menu_edit"
+            android:scaleType="centerInside"/>
+
+    </LinearLayout>
+</FrameLayout>

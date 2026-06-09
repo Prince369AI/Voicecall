@@ -1,0 +1,10 @@
+{
+  "name": "VoiceMagic",
+  "description": "Android Caller App with live VoIP and System Dialer integration featuring real-time AI-quality voice effects.",
+  "requestFramePermissions": [
+    "android.permission.RECORD_AUDIO",
+    "android.permission.READ_CONTACTS",
+    "android.permission.CALL_PHONE"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
